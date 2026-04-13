@@ -1,0 +1,1 @@
+web: cd bot && npm install && node index.js
